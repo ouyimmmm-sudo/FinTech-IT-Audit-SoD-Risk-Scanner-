@@ -1,0 +1,9 @@
+log_id,timestamp,user_id,role_status,action,resource,amount_usd,ip_address,session_id,approval_required
+LOG-101,2026-07-06T09:12:00,U_M201,Active,Initiate,swift_gateway,45000,192.168.12.45,SESS-9821,Yes
+LOG-102,2026-07-06T10:15:22,U_I088,Terminated,Write,prod_ledger_db,,10.0.4.150,SESS-4391,No
+LOG-103,2026-07-06T10:15:30,U_I088,Terminated,Modify,prod_ledger_db,,10.0.4.150,SESS-4391,No
+LOG-104,2026-07-06T11:02:11,U_M201,Active,Initiate,swift_gateway,85000,192.168.12.45,SESS-9821,Yes
+LOG-105,2026-07-06T13:40:15,U_M401,Active,Initiate,swift_gateway,1250000,192.168.12.89,SESS-1102,Yes
+LOG-106,2026-07-06T13:44:02,U_M401,Active,Approve,swift_gateway,1250000,192.168.12.89,SESS-1102,No
+LOG-107,2026-07-06T14:10:00,U_S302,Active,Approve,swift_gateway,85000,192.168.12.12,SESS-7653,No
+LOG-108,2026-07-06T15:05:44,U_S302,Active,Read,prod_ledger_db,,192.168.10.101,SESS-8922,No

@@ -1,0 +1,8 @@
+{
+  "name": "Remix: FinTech IT Audit \u0026 SoD Risk Scanner",
+  "description": "An enterprise-grade scanner for detecting Separation-of-Duties (SoD) violations and unauthorized access anomalies using automated compliance reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
